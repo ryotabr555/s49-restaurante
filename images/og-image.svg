@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#fefce8"/>
+  <circle cx="600" cy="280" r="100" stroke="#d97706" stroke-width="4" fill="#fef3c7"/>
+  <path d="M535 280 L580 325 L665 235" stroke="#d97706" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="600" y="430" font-family="Georgia, serif" font-size="48" font-weight="600" fill="#1c1917" text-anchor="middle">S.4.9 Restaurante</text>
+  <text x="600" y="490" font-family="Inter, sans-serif" font-size="24" fill="#57534e" text-anchor="middle">Self-Service • Marmitas a partir de R$ 11,99</text>
+  <text x="600" y="550" font-family="Inter, sans-serif" font-size="18" fill="#a8a29e" text-anchor="middle">Av. Gen. Osório de Paiva, 929c - Parangaba, Fortaleza - CE</text>
+</svg>

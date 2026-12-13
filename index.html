@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="S.4.9 Restaurante - Self-service em Fortaleza. Marmitas a partir de R$ 11,99. Comida caseira, preço justo e atendimento rápido.">
+    <meta name="keywords" content="restaurante, self-service, marmita, Fortaleza, Parangaba, almoço, comida caseira">
+    <meta property="og:title" content="S.4.9 Restaurante - Self-Service em Fortaleza">
+    <meta property="og:description" content="Marmitas a partir de R$ 11,99. Comida caseira, preço justo e atendimento rápido no bairro Parangaba.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/og-image.svg">
+    <title>S.4.9 Restaurante | Self-Service em Fortaleza - Marmitas a partir de R$ 11,99</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Navegação principal">
+            <a href="#" class="nav__logo" aria-label="S.4.9 Restaurante - Página inicial">
+                <svg class="nav__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 16 L14 20 L22 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="nav__logo-text">S.4.9</span>
+            </a>
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+                <span class="nav__toggle-icon" aria-hidden="true"></span>
+            </button>
+            <ul class="nav__menu" id="nav-menu" role="list">
+                <li><a href="#inicio" class="nav__link">Início</a></li>
+                <li><a href="#sobre" class="nav__link">Sobre</a></li>
+                <li><a href="#cardapio" class="nav__link">Cardápio</a></li>
+                <li><a href="#avaliacoes" class="nav__link">Avaliações</a></li>
+                <li><a href="#contato" class="nav__link">Contato</a></li>
+            </ul>
+            <a href="tel:+5585920053026" class="nav__phone" aria-label="Ligar para (85) 92005-3026">
+                <svg class="nav__phone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>(85) 92005-3026</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero__background" aria-hidden="true">
+                <div class="hero__overlay"></div>
+            </div>
+            <div class="hero__content container">
+                <div class="hero__badge">
+                    <span class="hero__badge-dot" aria-hidden="true"></span>
+                    Self-Service • Marmitas • Açaí
+                </div>
+                <h1 class="hero__title" id="hero-title">S.4.9 Restaurante</h1>
+                <p class="hero__subtitle">Comida caseira, preço justo e atendimento rápido no coração da Parangaba</p>
+                <div class="hero__highlights" role="list" aria-label="Destaques do restaurante">
+                    <div class="hero__highlight" role="listitem">
+                        <svg class="hero__highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <span>Abre seg. às 10:00</span>
+                    </div>
+                    <div class="hero__highlight" role="listitem">
+                        <svg class="hero__highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"/>
+                            <path d="M3 3v18h18"/>
+                        </svg>
+                        <span>Marmitas a partir de R$ 11,99</span>
+                    </div>
+                    <div class="hero__highlight" role="listitem">
+                        <svg class="hero__highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                        <span>Nota 5,0 no Google (4 avaliações)</span>
+                    </div>
+                </div>
+                <div class="hero__actions">
+                    <a href="#cardapio" class="btn btn--primary btn--lg">Ver Cardápio</a>
+                    <a href="https://maps.google.com/?q=Av.+Gen.+Os%C3%B3rio+de+Paiva,+929c+-+Parangaba,+Fortaleza+-+CE,+60720-015" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">Como Chegar</a>
+                </div>
+            </div>
+            <div class="hero__scroll" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="about" id="sobre" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Conheça-nos</span>
+                    <h2 class="section-title" id="about-title">Sabores que abraçam</h2>
+                    <p class="section-subtitle">No S.4.9, acreditamos que uma boa refeição não precisa ser complicada nem cara</p>
+                </header>
+                <div class="about__grid">
+                    <div class="about__content">
+                        <div class="about__text">
+                            <p>Localizado na Av. Gen. Osório de Paiva, 929c, no bairro Parangaba em Fortaleza, o S.4.9 Restaurante nasceu da vontade de oferecer almoço de qualidade para quem trabalha e estuda na região.</p>
+                            <p>Nosso sistema de self-service permite que você monte o prato do seu jeito, pagando pelo peso. E para quem prefere levar para casa ou para o trabalho, nossas marmitas a partir de <strong>R$ 11,99</strong> são a opção perfeita: completas, bem servidas e com aquele tempero de comida caseira.</p>
+                        </div>
+                        <div class="about__features" role="list" aria-label="Diferenciais do restaurante">
+                            <article class="about__feature" role="listitem">
+                                <div class="about__feature-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="about__feature-title">Ambiente Acolhedor</h3>
+                                <p class="about__feature-desc">Espaço limpo, organizado e confortável para sua refeição</p>
+                            </article>
+                            <article class="about__feature" role="listitem">
+                                <div class="about__feature-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="about__feature-title">Entrega Rápida</h3>
+                                <p class="about__feature-desc">Peça para viagem e receba seu almoço quentinho</p>
+                            </article>
+                            <article class="about__feature" role="listitem">
+                                <div class="about__feature-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                                    </svg>
+                                </div>
+                                <h3 class="about__feature-title">Preço Justo</h3>
+                                <p class="about__feature-desc">Comida de qualidade sem pesar no bolso</p>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="about__image" aria-hidden="true">
+                        <div class="about__image-main">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop&crop=center" alt="Interior do S.4.9 Restaurante - ambiente acolhedor" loading="lazy" width="400" height="300">
+                        </div>
+                        <div class="about__image-stats">
+                            <div class="about__stat">
+                                <span class="about__stat-number">5,0</span>
+                                <span class="about__stat-label">Estrelas no Google</span>
+                            </div>
+                            <div class="about__stat">
+                                <span class="about__stat-number">4</span>
+                                <span class="about__stat-label">Avaliações</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu" id="cardapio" aria-labelledby="menu-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Nosso Cardápio</span>
+                    <h2 class="section-title" id="menu-title">Opções para todos os gostos</h2>
+                    <p class="section-subtitle">Marmitas caprichadas, econômicas e completas para levar</p>
+                </header>
+                <div class="menu__tabs" role="tablist" aria-label="Categorias do cardápio">
+                    <button class="menu__tab menu__tab--active" role="tab" aria-selected="true" aria-controls="panel-economica" id="tab-economica" data-tab="economica">Marmita Econômica (380g)</button>
+                    <button class="menu__tab" role="tab" aria-selected="false" aria-controls="panel-estrogonofe" id="tab-estrogonofe" data-tab="estrogonofe">Estrogonofe Completo (500ml)</button>
+                    <button class="menu__tab" role="tab" aria-selected="false" aria-controls="panel-feijoada" id="tab-feijoada" data-tab="feijoada">Feijoada Completa (500g)</button>
+                    <button class="menu__tab" role="tab" aria-selected="false" aria-controls="panel-mistao" id="tab-mistao" data-tab="mistao">Mistão Churrasco (Promoção)</button>
+                    <button class="menu__tab" role="tab" aria-selected="false" aria-controls="panel-bebidas" id="tab-bebidas" data-tab="bebidas">Bebidas</button>
+                </div>
+                
+                <div class="menu__panels">
+                    <div class="menu__panel menu__panel--active" role="tabpanel" id="panel-economica" aria-labelledby="tab-economica">
+                        <div class="menu__grid">
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=300&h=200&fit=crop&crop=center" alt="Marmita Econômica de Estrogonofe de Frango" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Marmita Econômica de Estrogonofe de Frango</h3>
+                                        <span class="menu__item-price">R$ 11,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Linha econômica caprichada com 380g! Frango em cubos no molho cremoso, ideal pra quem busca preço baixo.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">380g</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Molho Cremoso</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&h=200&fit=crop&crop=center" alt="Marmita Econômica de Feijoada" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Marmita Econômica de Feijoada</h3>
+                                        <span class="menu__item-price">R$ 11,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Opção econômica com 380g, pensada para quem quer pagar menos! Feijão preto bem encorpado com linguiça.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">380g</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Feijão Preto</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                        <p class="menu__note">* Preços sujeitos a alteração. Consulte no local para cardápio do dia.</p>
+                    </div>
+
+                    <div class="menu__panel" role="tabpanel" id="panel-marmita" aria-labelledby="tab-marmita" hidden>
+                        <div class="menu__grid">
+                            <article class="menu__item menu__item--featured">
+                                <div class="menu__item-badge">Promoção</div>
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&h=200&fit=crop&crop=center" alt="Marmita Mistão Churrasco com 3 proteínas" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Marmita Mistão Churrasco (3 proteínas)</h3>
+                                        <span class="menu__item-price"><span class="menu__item-price-old">R$ 24,90</span> R$ 19,90</span>
+                                    </div>
+                                    <p class="menu__item-desc">Marmita 500g Mistão: linguiça suína, carne, frango. Arroz, farofa acebolada, vinagrete. Completa e bem servida.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--orange">3 Proteínas</span></li>
+                                        <li role="listitem"><span class="tag tag--green">Arroz</span></li>
+                                        <li role="listitem"><span class="tag tag--blue">Farofa Acebolada</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=300&h=200&fit=crop&crop=center" alt="Marmita Econômica de Estrogonofe de Frango" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Marmita Econômica de Estrogonofe de Frango</h3>
+                                        <span class="menu__item-price">R$ 11,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Linha econômica caprichada com 380g! Frango em cubos no molho cremoso, ideal pra quem busca preço baixo.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">380g</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Molho Cremoso</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&h=200&fit=crop&crop=center" alt="Marmita Econômica de Feijoada" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Marmita Econômica de Feijoada</h3>
+                                        <span class="menu__item-price">R$ 11,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Opção econômica com 380g, pensada para quem quer pagar menos! Feijão preto bem encorpado com linguiça.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">380g</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Feijão Preto</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=300&h=200&fit=crop&crop=center" alt="Estrogonofe de Frango Completo" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Estrogonofe de Frango Completo (500g)</h3>
+                                        <span class="menu__item-price">R$ 17,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Frango em cubos no molho cremoso, arroz branco soltinho, farofa e batata palha. Marmita completa de 500g que alimenta bem.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">500g</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Arroz + Farofa</span></li>
+                                        <li role="listitem"><span class="tag tag--blue">Batata Palha</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&h=200&fit=crop&crop=center" alt="Feijoada Completa Tradicional" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Feijoada Completa Tradicional (500ml)</h3>
+                                        <span class="menu__item-price">R$ 17,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Feijão preto bem encorpado com linguiça, arroz branco, salada verde e farofa. Marmita completa pra matar a fome.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--green">500ml</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Arroz + Salada</span></li>
+                                        <li role="listitem"><span class="tag tag--blue">Farofa</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="menu__panel" role="tabpanel" id="panel-acai" aria-labelledby="tab-acai" hidden>
+                        <div class="menu__grid">
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=300&h=200&fit=crop&crop=center" alt="Açaí na Tigela com granola e frutas" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Açaí na Tigela (300ml)</h3>
+                                        <span class="menu__item-price">R$ 12,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Açaí cremoso com granola, banana, leite condensado e opção de morango ou paçoca.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--purple">Açaí Premium</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Granola Crocante</span></li>
+                                        <li role="listitem"><span class="tag tag--green">Frutas Frescas</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=300&h=200&fit=crop&crop=center" alt="Açaí no Copo 500ml" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Açaí no Copo (500ml)</h3>
+                                        <span class="menu__item-price">R$ 16,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Versão maior para matar a vontade. Mesmos acompanhamentos da tigela, no copo para viagem.</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--purple">500ml</span></li>
+                                        <li role="listitem"><span class="tag tag--orange">Granola</span></li>
+                                        <li role="listitem"><span class="tag tag--green">Frutas</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="menu__item">
+                                <div class="menu__item-image" aria-hidden="true">
+                                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&h=200&fit=crop&crop=center" alt="Sobremesa do Dia - Pudim caseiro" loading="lazy" width="300" height="200">
+                                </div>
+                                <div class="menu__item-content">
+                                    <div class="menu__item-header">
+                                        <h3 class="menu__item-title">Sobremesa do Dia</h3>
+                                        <span class="menu__item-price">R$ 4,99</span>
+                                    </div>
+                                    <p class="menu__item-desc">Pudim, mousse, gelatina ou fruta da estação. Pergunte qual é a de hoje!</p>
+                                    <ul class="menu__item-tags" role="list">
+                                        <li role="listitem"><span class="tag tag--orange">Caseira</span></li>
+                                        <li role="listitem"><span class="tag tag--green">Fresca</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="menu__panel" role="tabpanel" id="panel-bebidas" aria-labelledby="tab-bebidas" hidden>
+                        <div class="menu__grid menu__grid--drinks">
+                            <article class="menu__item menu__item--drink">
+                                <div class="menu__item-content">
+                                    <h3 class="menu__item-title">Coca-Cola Original (lata 350ml)</h3>
+                                    <span class="menu__item-price">R$ 5,00</span>
+                                    <p class="menu__item-desc">Refrigerante original</p>
+                                </div>
+                            </article>
+                            <article class="menu__item menu__item--drink">
+                                <div class="menu__item-content">
+                                    <h3 class="menu__item-title">Coca-Cola Zero (lata 350ml)</h3>
+                                    <span class="menu__item-price">R$ 5,00</span>
+                                    <p class="menu__item-desc">Refrigerante zero açúcar</p>
+                                </div>
+                            </article>
+                            <article class="menu__item menu__item--drink">
+                                <div class="menu__item-content">
+                                    <h3 class="menu__item-title">Coca-Cola Original (1L)</h3>
+                                    <span class="menu__item-price">R$ 10,00</span>
+                                    <p class="menu__item-desc">Garrafa 1 litro</p>
+                                </div>
+                            </article>
+                            <article class="menu__item menu__item--drink">
+                                <div class="menu__item-content">
+                                    <h3 class="menu__item-title">Água Naturágua (500ml)</h3>
+                                    <span class="menu__item-price">R$ 3,00</span>
+                                    <p class="menu__item-desc">Água mineral natural</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews" id="avaliacoes" aria-labelledby="reviews-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">O que dizem</span>
+                    <h2 class="section-title" id="reviews-title">Aprovado por quem experimentou</h2>
+                    <p class="section-subtitle">Avaliações reais de clientes no Google Maps</p>
+                </header>
+                <div class="reviews__header">
+                    <div class="reviews__summary">
+                        <div class="reviews__score">
+                            <span class="reviews__score-number">5,0</span>
+                            <svg class="reviews__score-stars" viewBox="0 0 120 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/>
+                                <path d="M24 2l2.5 5.5 5.5.8-4 3.9.9 5.5L24 16.1 18.1 21.5l.9-5.5-4-3.9 5.5-.8L24 2z"/>
+                                <path d="M36 2l2.5 5.5 5.5.8-4 3.9.9 5.5L36 16.1 30.1 21.5l.9-5.5-4-3.9 5.5-.8L36 2z"/>
+                                <path d="M48 2l2.5 5.5 5.5.8-4 3.9.9 5.5L48 16.1 42.1 21.5l.9-5.5-4-3.9 5.5-.8L48 2z"/>
+                                <path d="M60 2l2.5 5.5 5.5.8-4 3.9.9 5.5L60 16.1 54.1 21.5l.9-5.5-4-3.9 5.5-.8L60 2z"/>
+                            </svg>
+                            <span class="reviews__score-count">4 avaliações</span>
+                        </div>
+                        <p class="reviews__summary-text">Nota máxima no Google Maps</p>
+                    </div>
+                </div>
+                <div class="reviews__slider" role="region" aria-label="Avaliações dos clientes">
+                    <div class="reviews__track">
+                        <article class="review" role="listitem">
+                            <div class="review__stars" aria-label="5 de 5 estrelas">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                            </div>
+                            <blockquote class="review__text">"Comida muito boa e preço bom! Recomendo!!!!"</blockquote>
+                            <footer class="review__author">
+                                <div class="review__avatar" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                                    </svg>
+                                </div>
+                                <div class="review__author-info">
+                                    <cite class="review__author-name">Maurílio José</cite>
+                                    <time class="review__author-date" datetime="2026-10">2 meses atrás</time>
+                                </div>
+                                <span class="review__source" aria-label="Avaliação no Google Maps">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                                    </svg>
+                                    Google Maps
+                                </span>
+                            </footer>
+                        </article>
+                        <article class="review" role="listitem">
+                            <div class="review__stars" aria-label="5 de 5 estrelas">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                            </div>
+                            <blockquote class="review__text">"Comida maravilhosa! E opções de marmitas a partir de 11,99! Além de um opção de açaí para sobremesa. 😋"</blockquote>
+                            <footer class="review__author">
+                                <div class="review__avatar" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                                    </svg>
+                                </div>
+                                <div class="review__author-info">
+                                    <cite class="review__author-name">Lívia Holanda</cite>
+                                    <time class="review__author-date" datetime="2026-10">2 meses atrás</time>
+                                </div>
+                                <span class="review__source" aria-label="Avaliação no Google Maps">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                                    </svg>
+                                    Google Maps
+                                </span>
+                            </footer>
+                        </article>
+                        <article class="review" role="listitem">
+                            <div class="review__stars" aria-label="5 de 5 estrelas">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 5.5 5.5.8-4 3.9.9 5.5L12 16.1 6.1 21.5l.9-5.5-4-3.9 5.5-.8L12 2z"/></svg>
+                            </div>
+                            <blockquote class="review__text">"Preço bom e muito rápido o pedido."</blockquote>
+                            <footer class="review__author">
+                                <div class="review__avatar" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                                    </svg>
+                                </div>
+                                <div class="review__author-info">
+                                    <cite class="review__author-name">Lucas Fernandes</cite>
+                                    <time class="review__author-date" datetime="2026-10">2 meses atrás</time>
+                                </div>
+                                <span class="review__source" aria-label="Avaliação no Google Maps">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                                    </svg>
+                                    Google Maps
+                                </span>
+                            </footer>
+                        </article>
+                    </div>
+                    <button class="reviews__nav reviews__nav--prev" aria-label="Avaliação anterior" hidden>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </button>
+                    <button class="reviews__nav reviews__nav--next" aria-label="Próxima avaliação">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="reviews__cta">
+                    <a href="https://www.google.com/maps/place/S.4.9+RESTAURANTE/@-3.7780948,-38.5727422,17z/data=!3m1!4b1!4m6!3m5!1s0x7c74d0042b9b7e9:0x8db91521b1e67283!8m2!3d-3.7781002!4d-38.5701673" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"/>
+                            <path d="M3 3v18h18"/>
+                        </svg>
+                        Ver mais no Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Venha nos visitar</span>
+                    <h2 class="section-title" id="contact-title">Estamos na Parangaba</h2>
+                    <p class="section-subtitle">Venha almoçar conosco ou peça sua marmita para viagem</p>
+                </header>
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <div class="contact__card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14"/>
+                                    <path d="M3 3v18h18"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3 class="contact__card-title">Endereço</h3>
+                                <address class="contact__card-text">Av. Gen. Osório de Paiva, 929c<br>Parangaba, Fortaleza - CE<br>60720-015</address>
+                            </div>
+                        </div>
+                        <div class="contact__card">
+                            <div class="contact__card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3 class="contact__card-title">Horário de Funcionamento</h3>
+                                <div class="contact__card-text">
+                                    <p><strong>Segunda a Sexta:</strong> 10:00 - 15:00</p>
+                                    <p><strong>Sábado:</strong> 10:00 - 14:00</p>
+                                    <p><strong>Domingo:</strong> Fechado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact__card">
+                            <div class="contact__card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3 class="contact__card-title">Telefone / WhatsApp</h3>
+                                <a href="tel:+5585920053026" class="contact__card-link">(85) 92005-3026</a>
+                                <a href="https://wa.me/5585920053026" target="_blank" rel="noopener noreferrer" class="contact__card-link contact__card-link--whatsapp">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.672zm-2.97 3.807c-1.751 0-3.485-.743-3.79-1.13l-.648-.836-.757.238c-.429.133-1.062.306-1.425.326-.362.02-.649-.227-.925-.588-.464-.562-1.215-1.826-1.012-2.357.074-.173.272-.52.67-1.106.174-.272.372-.52.618-.643.362-.198 1.4-.25 2.32-.268.67.02 1.293.272 1.477.66.118.249.203.58.198.674-.005.094-.22.25-.52.447-.415.273-.658.552-.772.719-.249.372-.424.934-.413 1.079.01.174.253.448.64.734.54.398.54.398 1.005-.153.486-.57.733-.653 1.584-1.248.945-.65 1.718-.916 2.129-.668.547.334 1.248.612 1.248 1.064 0 .57-.49.843-1.073.843-.497 0-1.195-.25-1.585-.734zm-5.42-6.487c-.734 0-1.323.56-1.383 1.307-.047.58-.03 1.012.124 1.275.22.374.925 2.094 1.993 3.217.946 1.004 1.523 1.653 1.72 1.865.15.16.173.28.094.358-.075.074-.306.124-.556.124-.249 0-.463-.05-.588-.124-.306-.198-.986-.916-2.296-3.075-1.188-1.95-1.45-2.732-1.45-2.845.025-.2.19-.348.44-.424.25-.074.574-.074.986-.025.414.05.67.224.67.734 0 .497-.22.695-.618.792-.416.1-.947.124-1.426.124z"/>
+                                    </svg>
+                                    WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__map" aria-label="Mapa de localização do restaurante">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.873494656654!2d-38.5727422!3d-3.7781002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c74d0042b9b7e9%3A0x8db91521b1e67283!2sS.4.9%20RESTAURANTE!5e0!3m2!1spt-BR!2sbr!4v1702828800000!5m2!1spt-BR!2sbr"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Localização do S.4.9 Restaurante no Google Maps">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo" aria-label="S.4.9 Restaurante - Página inicial">
+                        <svg class="footer__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 16 L14 20 L22 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="footer__logo-text">S.4.9</span>
+                    </a>
+                    <p class="footer__tagline">Comida caseira, preço justo e atendimento rápido no coração da Parangaba</p>
+                    <div class="footer__social" role="list" aria-label="Redes sociais">
+                        <a href="https://www.google.com/maps/place/S.4.9+RESTAURANTE/@-3.7780948,-38.5727422,17z/data=!3m1!4b1!4m6!3m5!1s0x7c74d0042b9b7e9:0x8db91521b1e67283!8m2!3d-3.7781002!4d-38.5701673" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Google Maps">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/5585920053026" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.672zm-2.97 3.807c-1.751 0-3.485-.743-3.79-1.13l-.648-.836-.757.238c-.429.133-1.062.306-1.425.326-.362.02-.649-.227-.925-.588-.464-.562-1.215-1.826-1.012-2.357.074-.173.272-.52.67-1.106.174-.272.372-.52.618-.643.362-.198 1.4-.25 2.32-.268.67.02 1.293.272 1.477.66.118.249.203.58.198.674-.005.094-.22.25-.52.447-.415.273-.658.552-.772.719-.249.372-.424.934-.413 1.079.01.174.253.448.64.734.54.398.54.398 1.005-.153.486-.57.733-.653 1.584-1.248.945-.65 1.718-.916 2.129-.668.547.334 1.248.612 1.248 1.064 0 .57-.49.843-1.073.843-.497 0-1.195-.25-1.585-.734zm-5.42-6.487c-.734 0-1.323.56-1.383 1.307-.047.58-.03 1.012.124 1.275.22.374.925 2.094 1.993 3.217.946 1.004 1.523 1.653 1.72 1.865.15.16.173.28.094.358-.075.074-.306.124-.556.124-.249 0-.463-.05-.588-.124-.306-.198-.986-.916-2.296-3.075-1.188-1.95-1.45-2.732-1.45-2.845.025-.2.19-.348.44-.424.25-.074.574-.074.986-.025.414.05.67.224.67.734 0 .497-.22.695-.618.792-.416.1-.947.124-1.426.124z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <nav class="footer__nav" aria-label="Navegação do rodapé">
+                    <div class="footer__nav-col">
+                        <h4 class="footer__nav-title">Cardápio</h4>
+                        <ul role="list">
+                            <li><a href="#cardapio" data-tab="selfservice">Self-Service</a></li>
+                            <li><a href="#cardapio" data-tab="marmita">Marmitas</a></li>
+                            <li><a href="#cardapio" data-tab="acai">Açaí & Sobremesas</a></li>
+                            <li><a href="#cardapio" data-tab="bebidas">Bebidas</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-col">
+                        <h4 class="footer__nav-title">Informações</h4>
+                        <ul role="list">
+                            <li><a href="#sobre">Sobre Nós</a></li>
+                            <li><a href="#avaliacoes">Avaliações</a></li>
+                            <li><a href="#contato">Localização</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-col">
+                        <h4 class="footer__nav-title">Contato</h4>
+                        <ul role="list">
+                            <li><a href="tel:+5585920053026">(85) 92005-3026</a></li>
+                            <li><a href="https://wa.me/5585920053026" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                            <li><a href="https://maps.google.com/?q=Av.+Gen.+Os%C3%B3rio+de+Paiva,+929c+-+Parangaba,+Fortaleza+-+CE,+60720-015" target="_blank" rel="noopener noreferrer">Como Chegar</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2025 S.4.9 Restaurante. Todos os direitos reservados.</p>
+                <p class="footer__made">Desenvolvido com carinho para a Parangaba</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
